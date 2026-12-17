@@ -78,3 +78,10 @@ Mahesh Vyankat Gawali
 BCA Graduate | Aspiring Data Analyst
 
 Skills: Excel, SQL, Power BI and Python.
+
+
+
+
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](Dashboard.png)
